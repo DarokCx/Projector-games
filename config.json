@@ -1,0 +1,37 @@
+{
+  "camera": {
+    "type": "opencv",
+    "index": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "stream": "depth",
+    "depth_min_mm": 500,
+    "depth_max_mm": 4500
+  },
+  "detector": {
+    "threshold": 35,
+    "min_blob_area": 600,
+    "max_blob_area": 50000,
+    "blur_size": 7,
+    "morph_iterations": 2,
+    "background_learning_rate": 0.01
+  },
+  "projector": {
+    "width": 1280,
+    "height": 720,
+    "fullscreen": false
+  },
+  "debug": {
+    "enabled": true,
+    "window_scale": 0.75
+  },
+  "calibration": {
+    "file": "calibration.json"
+  },
+  "game": {
+    "particle_count": 500,
+    "interaction_radius": 75,
+    "particle_speed": 1.8
+  }
+}
